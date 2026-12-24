@@ -1,0 +1,31 @@
+model,mode,resolution,endpoint,provider,accounts_group,jobs,accounts,finished,failed,still_open,refused_by_safety_filter,refused_real_person,failed_other,busy_or_timeout,photo_unreadable,other_error,failed_reason_unknown,refusals_from_accounts,most_refusals_one_account,refunded,failed_not_refunded_free_tier,jobs_from_deleted_accounts,first_day,last_day
+Kling 3.0 Omni,reference,720p,fal-ai/kling-video/o3/standard/reference-to-video,fal,users,1345,1124,1161,184,0,155,0,29,12,8,5,4,93,6,177,7,12,2026-10-27,2026-12-23
+Vidu Q2,reference,any,fal-ai/vidu/q2/reference-to-video,fal,users,987,951,932,55,0,53,0,2,0,0,2,0,33,7,50,5,2,2026-11-05,2026-12-23
+PixVerse C1,reference,any,fal-ai/pixverse/c1/reference-to-video,fal,users,162,156,155,7,0,7,0,0,0,0,0,0,4,4,7,0,0,2026-11-02,2026-12-23
+Kling 4,reference,any,kling/v4/reference-to-video,fal,users,123,51,122,1,0,1,0,0,0,0,0,0,1,1,1,0,1,2026-10-27,2026-12-23
+MiniMax H3,reference,any,minimax/h3/reference-to-video,fal,users,66,57,53,13,0,13,0,0,0,0,0,0,8,4,12,1,0,2026-11-05,2026-12-17
+Wan 3.0,reference,any,alibaba/wan-3.0/reference-to-video,fal,users,61,38,29,32,0,32,0,0,0,0,0,0,19,5,30,2,0,2026-10-27,2026-12-14
+Vidu Q4,reference,any,fal-ai/vidu/q4/reference-to-video,fal,users,31,24,23,8,0,8,0,0,0,0,0,0,5,3,8,0,0,2026-11-02,2026-11-28
+Kling 3.0 Omni,reference,1080p,fal-ai/kling-video/o3/pro/reference-to-video,fal,users,26,17,25,1,0,0,0,1,0,0,1,0,0,0,1,0,0,2026-10-28,2026-12-22
+Happy Horse 1.1,reference,any,alibaba/happy-horse/v1.1/reference-to-video,fal,users,6,3,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-06,2026-12-11
+Seedance 2.5,reference,any (fal),bytedance/seedance-2.5/reference-to-video,fal,users,3,1,0,3,0,3,2,0,0,0,0,0,1,3,3,0,0,2026-10-27,2026-10-27
+Gemini Omni Flash,reference,any,google/gemini-omni-flash/v1.1/reference-to-video,fal,users,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-14,2026-11-14
+Kling 3.0 Omni,text only,720p,fal-ai/kling-video/o3/standard/text-to-video,fal,users,58,54,49,9,0,6,0,3,3,0,0,0,4,2,9,0,0,2026-10-29,2026-12-10
+Vidu Q2,text only,any,fal-ai/vidu/q2/text-to-video,fal,users,44,44,44,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-08,2026-12-05
+MiniMax H3,text only,any,minimax/h3/text-to-video,fal,users,22,22,22,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-10,2026-11-12
+PixVerse C1,text only,any,fal-ai/pixverse/c1/text-to-video,fal,users,7,7,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-10-29,2026-11-27
+Kling 4,text only,any,kling/v4/text-to-video,fal,users,7,4,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-10-29,2026-11-27
+Wan 3.0,text only,any,alibaba/wan-3.0/text-to-video,fal,users,5,5,3,2,0,2,0,0,0,0,0,0,2,1,2,0,0,2026-10-29,2026-12-01
+Kling 3.0 Omni,text only,1080p,fal-ai/kling-video/o3/pro/text-to-video,fal,users,2,2,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-10-31,2026-11-03
+Gemini Omni Flash,text only,any,google/gemini-omni-flash/v1.1/text-to-video,fal,users,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-10-29,2026-10-29
+Kling 4,video edit,any,kling/v4/video-to-video/edit,fal,users,6,4,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-23,2026-12-18
+Kling 3.0 Omni,reference,720p,fal-ai/kling-video/o3/standard/reference-to-video,fal,own,142,2,139,3,0,0,0,3,0,0,3,0,0,0,3,0,0,2026-10-22,2026-12-22
+Kling 4,reference,any,kling/v4/reference-to-video,fal,own,106,2,104,2,0,2,0,0,0,0,0,0,1,2,2,0,0,2026-10-24,2026-12-21
+PixVerse C1,reference,any,fal-ai/pixverse/c1/reference-to-video,fal,own,6,1,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-11-02,2026-12-09
+MiniMax H3,reference,any,minimax/h3/reference-to-video,fal,own,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-12-08,2026-12-08
+Muse Video 2,reference,any,meta/muse-video-2/reference-to-video,fal,own,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-12-17,2026-12-17
+Seedance 2.5,reference,720p (BytePlus),byteplus/dreamina-seedance-2-5-260628/reference-to-video,byteplus,own,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-12-17,2026-12-17
+Seedance 2.6 Flash,reference,720p (BytePlus),byteplus/dreamina-seedance-2-6-flash-261215/reference-to-video,byteplus,own,1,1,0,1,0,0,0,1,0,0,1,0,0,0,1,0,0,2026-12-21,2026-12-21
+Seedance 2.6,reference,any,bytedance/seedance-2.6/reference-to-video,fal,own,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-12-22,2026-12-22
+Kling 3.0 Omni,text only,720p,fal-ai/kling-video/o3/standard/text-to-video,fal,own,2,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-10-31,2026-12-10
+Kling 4,text only,any,kling/v4/text-to-video,fal,own,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2026-12-17,2026-12-17

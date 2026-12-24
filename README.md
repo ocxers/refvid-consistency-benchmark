@@ -6,6 +6,15 @@ Does the character or product an AI video model is given as reference photos sta
 
 Version 1, 2026-12-17. Author: Louis Chi, [RefVid](https://refvid.com). Licence: [CC BY 4.0](LICENSE): reuse with a link to the benchmark page.
 
+## Studies
+
+One study a week, each in its own folder under [`studies/`](studies), with its data and figures. The benchmark below is study #1 and lives at the repository root.
+
+| Date | Study | Question | Data | Page |
+| --- | --- | --- | --- | --- |
+| 2026-12-17 | #1 Reference consistency benchmark | Does the subject in the reference photos stay the same in every frame, per model? | [root](#results) | [refvid.com](https://refvid.com/research/ai-video-model-benchmark) |
+| 2026-12-24 | #2 Why AI video generation fails | Of 2,963 real jobs on 11 models, what failed, and how much of it was the safety filter? | [studies/2026-12-24-ai-video-generation-failed](studies/2026-12-24-ai-video-generation-failed) | [refvid.com](https://refvid.com/research/ai-video-generation-failed) |
+
 ## What is measured
 
 Reference consistency only: whether the subject in the reference photos is the subject in the clip. Not motion quality, prompt adherence, realism or sound. Three invented subjects, so the photos can be published: **Mia** (a person, 4 photos), **AERO 1** (a running shoe, 3 photos) and **HALDE** (a ceramic mug, 5 photos). Reference photos: [figures/refs-mia.jpg](figures/refs-mia.jpg), [figures/refs-aero1.jpg](figures/refs-aero1.jpg), [figures/refs-halde.jpg](figures/refs-halde.jpg).
