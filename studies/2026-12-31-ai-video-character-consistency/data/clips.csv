@@ -1,36 +1,36 @@
 episode,episode_title,shot,start_s,end_s,shot_content,model,character,verdict,seconds_checked,note,video
-ep01,"Ep 1, The Last Slice of Watermelon",2,1.20,4.20,Henry peeks over the table,Kling 3.0 Omni,Henry,Held,2.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",3,4.20,7.20,GuaPi close-up,Kling 3.0 Omni,GuaPi,Held,5.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",4,7.20,10.20,"Xiaobai close-up, drooling",Kling 3.0 Omni,Xiaobai,Held,8.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Henry,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,GuaPi,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Xiaobai,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Henry,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,GuaPi,Drifted,"13.4, 13.6",a plain white goose: the beige neck and the brown stripe are gone; knob and black beak are back by 14.5 s,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Xiaobai,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Henry,"Held, with a note",15.6,face smeared by motion at 15.6 s,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,GuaPi,Drifted,"16.0, 16.3","back of the neck white, no dark-brown stripe (16.0 s); knob present from the front (16.3 s)",https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Xiaobai,Held,"15.6, 16.3",,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Henry,"Held, with a note",18.5,motion blur,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,GuaPi,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Xiaobai,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Henry,Not readable,20.3,only an arm and a leg in frame,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,GuaPi,Held,20.3,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Xiaobai,Held,21.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",10,22.67,25.67,Henry opens the fan umbrella,Kling 3.0 Omni,Henry,"Held, with a note",24.0,the bun-face pocket is on his left side; the sheet has it on his right,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Henry,Held,27.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,GuaPi,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Xiaobai,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Henry,Held,30.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,GuaPi,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Xiaobai,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",13,31.67,34.67,the fan bursts into smoke,Kling 3.0 Omni,Henry,Held,33.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Henry,"Held, with a note","35.6, 36.2",face smeared at 36.2 s,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,GuaPi,Not readable,"35.6, 36.4",face smeared into a dark patch,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Xiaobai,Held,35.6,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Henry,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,GuaPi,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
-ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Xiaobai,Held,39.3,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",2,1.20,4.20,Henry peeks over the table,Kling 3.0 Omni,Henry,Held,2.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",3,4.20,7.20,GuaPi close-up,Kling 3.0 Omni,GuaPi,Held,5.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",4,7.20,10.20,"Xiaobai close-up, drooling",Kling 3.0 Omni,Xiaobai,Held,8.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Henry,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,GuaPi,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Xiaobai,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Henry,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,GuaPi,Drifted,"13.4, 13.6",a plain white goose: the beige neck and the brown stripe are gone; knob and black beak are back by 14.5 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Xiaobai,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Henry,"Held, with a note",15.6,face smeared by motion at 15.6 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,GuaPi,Drifted,"16.0, 16.3","back of the neck white, no dark-brown stripe (16.0 s); knob present from the front (16.3 s)",https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Xiaobai,Held,"15.6, 16.3",,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Henry,"Held, with a note",18.5,motion blur,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,GuaPi,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Xiaobai,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Henry,Not readable,20.3,only an arm and a leg in frame,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,GuaPi,Held,20.3,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Xiaobai,Held,21.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",10,22.67,25.67,Henry opens the fan umbrella,Kling 3.0 Omni,Henry,"Held, with a note",24.0,the bun-face pocket is on his left side; the sheet has it on his right,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Henry,Held,27.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,GuaPi,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Xiaobai,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Henry,Held,30.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,GuaPi,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Xiaobai,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",13,31.67,34.67,the fan bursts into smoke,Kling 3.0 Omni,Henry,Held,33.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Henry,"Held, with a note","35.6, 36.2",face smeared at 36.2 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,GuaPi,Not readable,"35.6, 36.4",face smeared into a dark patch,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Xiaobai,Held,35.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Henry,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,GuaPi,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Xiaobai,Held,39.3,,https://refvid.com/media/series/guapi/ep01.mp4
 ep02,"Ep 2, The Shrink Torch",1,0.00,0.43,Xiaobai with his bone,Kling 3.0 Omni,Xiaobai,"Held, with a note",0.2,a darker red-brown patch over one eye and brow,https://refvid.com/media/series/guapi/ep02.mp4
 ep02,"Ep 2, The Shrink Torch",2,0.43,1.80,GuaPi spreads his wings and honks,Kling 3.0 Omni,GuaPi,Held,"0.5, 1.2",,https://refvid.com/media/series/guapi/ep02.mp4
 ep02,"Ep 2, The Shrink Torch",3,1.80,4.43,"Xiaobai close-up, bone in mouth",Kling 3.0 Omni,Xiaobai,Held,3.0,,https://refvid.com/media/series/guapi/ep02.mp4

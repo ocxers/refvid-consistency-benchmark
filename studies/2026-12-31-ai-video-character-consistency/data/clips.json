@@ -5,7 +5,7 @@
  "license": "CC BY 4.0",
  "episodes": {
   "ep01": {
-   "title": "Ep 1, The Last Slice of Watermelon",
+   "title": "Ep 1, The Last Slice",
    "file": "https://refvid.com/media/series/guapi/ep01.mp4",
    "page": "https://refvid.com/series/guapi/episode-1",
    "made": "2026-10-25",
@@ -54,7 +54,7 @@
  "rows": [
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 2,
    "start_s": "1.20",
    "end_s": "4.20",
@@ -68,7 +68,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 3,
    "start_s": "4.20",
    "end_s": "7.20",
@@ -82,7 +82,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 4,
    "start_s": "7.20",
    "end_s": "10.20",
@@ -96,7 +96,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 5,
    "start_s": "10.20",
    "end_s": "13.20",
@@ -110,7 +110,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 5,
    "start_s": "10.20",
    "end_s": "13.20",
@@ -124,7 +124,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 5,
    "start_s": "10.20",
    "end_s": "13.20",
@@ -138,7 +138,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 6,
    "start_s": "13.20",
    "end_s": "15.20",
@@ -152,7 +152,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 6,
    "start_s": "13.20",
    "end_s": "15.20",
@@ -166,7 +166,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 6,
    "start_s": "13.20",
    "end_s": "15.20",
@@ -180,7 +180,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 7,
    "start_s": "15.20",
    "end_s": "16.77",
@@ -194,7 +194,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 7,
    "start_s": "15.20",
    "end_s": "16.77",
@@ -208,7 +208,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 7,
    "start_s": "15.20",
    "end_s": "16.77",
@@ -222,7 +222,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 8,
    "start_s": "16.77",
    "end_s": "19.67",
@@ -236,7 +236,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 8,
    "start_s": "16.77",
    "end_s": "19.67",
@@ -250,7 +250,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 8,
    "start_s": "16.77",
    "end_s": "19.67",
@@ -264,7 +264,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 9,
    "start_s": "19.67",
    "end_s": "22.67",
@@ -278,7 +278,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 9,
    "start_s": "19.67",
    "end_s": "22.67",
@@ -292,7 +292,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 9,
    "start_s": "19.67",
    "end_s": "22.67",
@@ -306,7 +306,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 10,
    "start_s": "22.67",
    "end_s": "25.67",
@@ -320,7 +320,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 11,
    "start_s": "25.67",
    "end_s": "28.67",
@@ -334,7 +334,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 11,
    "start_s": "25.67",
    "end_s": "28.67",
@@ -348,7 +348,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 11,
    "start_s": "25.67",
    "end_s": "28.67",
@@ -362,7 +362,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 12,
    "start_s": "28.67",
    "end_s": "31.67",
@@ -376,7 +376,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 12,
    "start_s": "28.67",
    "end_s": "31.67",
@@ -390,7 +390,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 12,
    "start_s": "28.67",
    "end_s": "31.67",
@@ -404,7 +404,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 13,
    "start_s": "31.67",
    "end_s": "34.67",
@@ -418,7 +418,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 14,
    "start_s": "34.67",
    "end_s": "38.17",
@@ -432,7 +432,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 14,
    "start_s": "34.67",
    "end_s": "38.17",
@@ -446,7 +446,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 14,
    "start_s": "34.67",
    "end_s": "38.17",
@@ -460,7 +460,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 15,
    "start_s": "38.17",
    "end_s": "40.09",
@@ -474,7 +474,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 15,
    "start_s": "38.17",
    "end_s": "40.09",
@@ -488,7 +488,7 @@
   },
   {
    "episode": "ep01",
-   "episode_title": "Ep 1, The Last Slice of Watermelon",
+   "episode_title": "Ep 1, The Last Slice",
    "shot": 15,
    "start_s": "38.17",
    "end_s": "40.09",
