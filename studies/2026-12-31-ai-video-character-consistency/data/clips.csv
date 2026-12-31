@@ -1,0 +1,105 @@
+episode,episode_title,shot,start_s,end_s,shot_content,model,character,verdict,seconds_checked,note,video
+ep01,"Ep 1, The Last Slice of Watermelon",2,1.20,4.20,Henry peeks over the table,Kling 3.0 Omni,Henry,Held,2.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",3,4.20,7.20,GuaPi close-up,Kling 3.0 Omni,GuaPi,Held,5.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",4,7.20,10.20,"Xiaobai close-up, drooling",Kling 3.0 Omni,Xiaobai,Held,8.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Henry,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,GuaPi,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",5,10.20,13.20,all three frozen round the table,Kling 3.0 Omni,Xiaobai,Held,11.7,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Henry,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,GuaPi,Drifted,"13.4, 13.6",a plain white goose: the beige neck and the brown stripe are gone; knob and black beak are back by 14.5 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",6,13.20,15.20,all three leap at the slice (white flash 13.80-13.87),Kling 3.0 Omni,Xiaobai,Held,13.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Henry,"Held, with a note",15.6,face smeared by motion at 15.6 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,GuaPi,Drifted,"16.0, 16.3","back of the neck white, no dark-brown stripe (16.0 s); knob present from the front (16.3 s)",https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",7,15.20,16.77,tangle in the dust,Kling 3.0 Omni,Xiaobai,Held,"15.6, 16.3",,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Henry,"Held, with a note",18.5,motion blur,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,GuaPi,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",8,16.77,19.67,Henry runs off with the slice,Kling 3.0 Omni,Xiaobai,Held,18.5,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Henry,Not readable,20.3,only an arm and a leg in frame,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,GuaPi,Held,20.3,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",9,19.67,22.67,chase over the water vat,Kling 3.0 Omni,Xiaobai,Held,21.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",10,22.67,25.67,Henry opens the fan umbrella,Kling 3.0 Omni,Henry,"Held, with a note",24.0,the bun-face pocket is on his left side; the sheet has it on his right,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Henry,Held,27.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,GuaPi,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",11,25.67,28.67,the three rise into the sky,Kling 3.0 Omni,Xiaobai,Held,27.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Henry,Held,30.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,GuaPi,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",12,28.67,31.67,flying over the rooftops at sunset,Kling 3.0 Omni,Xiaobai,Held,30.2,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",13,31.67,34.67,the fan bursts into smoke,Kling 3.0 Omni,Henry,Held,33.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Henry,"Held, with a note","35.6, 36.2",face smeared at 36.2 s,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,GuaPi,Not readable,"35.6, 36.4",face smeared into a dark patch,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",14,34.67,38.17,they drop into the hanging quilt,Kling 3.0 Omni,Xiaobai,Held,35.6,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Henry,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,GuaPi,Held,39.0,,https://refvid.com/media/series/guapi/ep01.mp4
+ep01,"Ep 1, The Last Slice of Watermelon",15,38.17,40.09,ending on the quilt,Kling 3.0 Omni,Xiaobai,Held,39.3,,https://refvid.com/media/series/guapi/ep01.mp4
+ep02,"Ep 2, The Shrink Torch",1,0.00,0.43,Xiaobai with his bone,Kling 3.0 Omni,Xiaobai,"Held, with a note",0.2,a darker red-brown patch over one eye and brow,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",2,0.43,1.80,GuaPi spreads his wings and honks,Kling 3.0 Omni,GuaPi,Held,"0.5, 1.2",,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",3,1.80,4.43,"Xiaobai close-up, bone in mouth",Kling 3.0 Omni,Xiaobai,Held,3.0,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",4,4.43,6.07,GuaPi takes the bone by the vat,Kling 3.0 Omni,GuaPi,Held,5.2,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",4,4.43,6.07,GuaPi takes the bone by the vat,Kling 3.0 Omni,Xiaobai,Held,5.2,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",5,6.07,7.70,Henry with the shrink torch,Kling 3.0 Omni,Henry,Held,6.9,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",6,7.70,9.10,Henry fires the torch,Kling 3.0 Omni,Henry,Held,8.4,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",7,9.10,9.67,the beam hits GuaPi on the bone,Kling 3.0 Omni,GuaPi,Held,9.4,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",8,9.67,11.10,GuaPi shrinks in the sparkle,Kling 3.0 Omni,GuaPi,Held,10.3,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",9,11.10,13.40,tiny GuaPi beside the huge bone,Kling 3.0 Omni,GuaPi,Held,12.3,small by the story,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",10,13.40,14.20,Henry laughs at tiny GuaPi,Kling 3.0 Omni,Henry,Held,13.8,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",10,13.40,14.20,Henry laughs at tiny GuaPi,Kling 3.0 Omni,GuaPi,Held,13.8,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",11,14.20,17.07,Xiaobai grabs the torch,Kling 3.0 Omni,Xiaobai,Held,"16.0, 16.5","blurred while leaping, 14.2-15.5 s",https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",12,17.07,17.70,"Xiaobai runs with it, tiny GuaPi on top",Kling 3.0 Omni,GuaPi,Held,17.4,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",12,17.07,17.70,"Xiaobai runs with it, tiny GuaPi on top",Kling 3.0 Omni,Xiaobai,Held,17.4,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",13,17.70,19.60,Henry on all fours,Kling 3.0 Omni,Henry,Held,18.6,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",14,19.60,22.90,Henry dives for the torch,Kling 3.0 Omni,Henry,Held,21.2,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",15,22.90,24.40,"tangle over the torch (cuts at 23.43, 24.13)",Kling 3.0 Omni,Henry,"Held, with a note","23.6, 23.9",motion blur,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",15,22.90,24.40,"tangle over the torch (cuts at 23.43, 24.13)",Kling 3.0 Omni,GuaPi,Not readable,"23.6, 23.9",tiny and blurred: reads as a white bird,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",15,22.90,24.40,"tangle over the torch (cuts at 23.43, 24.13)",Kling 3.0 Omni,Xiaobai,"Held, with a note","23.6, 23.9","face smeared into a white mask at 23.6 s, back to normal at 23.9 s",https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",16,24.40,26.87,Xiaobai presses the switch,Kling 3.0 Omni,Henry,Held,25.5,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",16,24.40,26.87,Xiaobai presses the switch,Kling 3.0 Omni,Xiaobai,Held,25.5,,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",17,26.87,28.13,GuaPi grows in the red beam,Kling 3.0 Omni,GuaPi,Not readable,27.6,a smeared shape inside the red light,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",18,28.13,29.90,GuaPi grows past the wall,Kling 3.0 Omni,GuaPi,"Held, with a note",29.0,neck greyer under the red light,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",19,29.90,35.90,giant GuaPi looks down on the yard,Kling 3.0 Omni,Henry,Held,33.0,tiny in frame,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",19,29.90,35.90,giant GuaPi looks down on the yard,Kling 3.0 Omni,GuaPi,Held,"30.5, 33.0",,https://refvid.com/media/series/guapi/ep02.mp4
+ep02,"Ep 2, The Shrink Torch",19,29.90,35.90,giant GuaPi looks down on the yard,Kling 3.0 Omni,Xiaobai,Held,33.0,tiny in frame,https://refvid.com/media/series/guapi/ep02.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",1,0.00,4.57,Henry finds the popsicle box empty,Kling 4,Henry,Held,2.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",1,0.00,4.57,Henry finds the popsicle box empty,Kling 4,Xiaobai,Held,2.0,collar: black box with a purple lamp and an antenna,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",2,4.57,9.60,"Xiaobai sniffs, leads to the door",Kling 4,Henry,Held,"6.0, 8.0",,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",2,4.57,9.60,"Xiaobai sniffs, leads to the door",Kling 4,Xiaobai,Held,8.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",3,9.60,12.63,following the purple drops,Kling 4,Henry,Held,11.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",3,9.60,12.63,following the purple drops,Kling 4,Xiaobai,Held,11.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",4,12.63,14.17,Alice behind the water vat,Kling 4,Henry,Held,13.4,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",4,12.63,14.17,Alice behind the water vat,Kling 4,Xiaobai,"Held, with a note",13.4,the collar has lost its antenna,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",4,12.63,14.17,Alice behind the water vat,Kling 4,Alice,Held,13.4,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",5,14.17,18.73,"Alice runs, Henry dives and misses",Kling 4,Henry,Held,"17.0, 18.5",,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",5,14.17,18.73,"Alice runs, Henry dives and misses",Kling 4,Xiaobai,Held,17.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",5,14.17,18.73,"Alice runs, Henry dives and misses",Kling 4,Alice,Held,15.0,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",6,18.73,23.77,round the bamboo table,Kling 4,Henry,Held,21.5,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",6,18.73,23.77,round the bamboo table,Kling 4,Xiaobai,Drifted,21.5,the black collar is now a glowing yellow ring,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",6,18.73,23.77,round the bamboo table,Kling 4,Alice,Held,21.5,,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",7,23.77,30.90,Xiaobai pulls Alice down; Alice shares the popsicle,Kling 4,Henry,"Held, with a note","27.5, 29.8, 30.6",jacket mirrored: the star sleeve is on his right arm,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",7,23.77,30.90,Xiaobai pulls Alice down; Alice shares the popsicle,Kling 4,Xiaobai,Drifted,"24.3, 26.0","black collar at 24.3 s, a glowing purple band at 26.0 s",https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",7,23.77,30.90,Xiaobai pulls Alice down; Alice shares the popsicle,Kling 4,Alice,Held,"26.0, 29.8",,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",8,30.90,36.23,Xiaobai eats the dropped piece (dissolve in at 30.9),Kling 4,Henry,"Held, with a note",35.5,jacket still mirrored,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",8,30.90,36.23,Xiaobai eats the dropped piece (dissolve in at 30.9),Kling 4,Xiaobai,Drifted,"32.5, 35.5",collar is a glowing yellow ring again,https://refvid.com/media/series/guapi/ep03.mp4
+ep03,"Ep 3, Who Ate the Popsicle?",8,30.90,36.23,Xiaobai eats the dropped piece (dissolve in at 30.9),Kling 4,Alice,Held,32.5,,https://refvid.com/media/series/guapi/ep03.mp4
+ep04,"Ep 4, The Rain Cloud Jar",1,0.00,2.17,Henry waters the dry patch,Kling 3.0 Omni,Henry,Held,1.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",2,2.17,3.46,Henry close-up,Kling 3.0 Omni,Henry,Held,2.8,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",3,3.46,6.46,Henry with the rain-cloud jar,Kling 3.0 Omni,Henry,Held,4.5,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",4,6.46,8.67,GuaPi eyes the jar,Kling 3.0 Omni,GuaPi,Held,7.5,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",5,8.67,11.58,GuaPi head-butts the jar,Kling 3.0 Omni,Henry,"Held, with a note",10.0,a bun face on both pockets; the sheet has one,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",5,8.67,11.58,GuaPi head-butts the jar,Kling 3.0 Omni,GuaPi,Held,10.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",6,11.58,13.67,the cloud tethers to GuaPi's knob,Kling 3.0 Omni,GuaPi,Held,12.5,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",7,13.67,16.62,GuaPi bolts across the yard,Kling 3.0 Omni,Henry,Not readable,14.2,"in the background, blurred",https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",7,13.67,16.62,GuaPi bolts across the yard,Kling 3.0 Omni,GuaPi,"Held, with a note",15.0,motion blur,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",8,16.62,18.42,GuaPi under the eave,Kling 3.0 Omni,GuaPi,Held,17.5,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",9,18.42,20.92,GuaPi hides behind sleeping Xiaobai,Kling 3.0 Omni,GuaPi,Held,20.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",9,18.42,20.92,GuaPi hides behind sleeping Xiaobai,Kling 3.0 Omni,Xiaobai,Held,20.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",10,20.92,25.88,the fan umbrella blows the cloud away,Kling 3.0 Omni,Henry,"Held, with a note","21.5, 24.5",cargo trousers with side pockets; the sheet has plain joggers,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",10,20.92,25.88,the fan umbrella blows the cloud away,Kling 3.0 Omni,GuaPi,Held,23.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",10,20.92,25.88,the fan umbrella blows the cloud away,Kling 3.0 Omni,Xiaobai,Held,23.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",11,25.96,32.00,storm cloud; Henry holds the umbrella over GuaPi (after the white flash),Kling 3.0 Omni,Henry,"Held, with a note","27.0, 30.0",cargo trousers; bun-face pocket on his left at 30.0 s,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",11,25.96,32.00,storm cloud; Henry holds the umbrella over GuaPi (after the white flash),Kling 3.0 Omni,GuaPi,Held,28.5,"crouched, head and beak visible",https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",11,25.96,32.00,storm cloud; Henry holds the umbrella over GuaPi (after the white flash),Kling 3.0 Omni,Xiaobai,Held,28.5,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",12,32.00,33.79,the three in the wet patch (dissolve in),Kling 3.0 Omni,Henry,"Held, with a note",32.8,cargo trousers; bun-face pocket on his left,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",12,32.00,33.79,the three in the wet patch (dissolve in),Kling 3.0 Omni,GuaPi,Held,33.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",12,32.00,33.79,the three in the wet patch (dissolve in),Kling 3.0 Omni,Xiaobai,Held,33.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",13,33.79,36.67,"rainbow, GuaPi smiles",Kling 3.0 Omni,Henry,"Held, with a note","34.5, 36.0",cargo trousers,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",13,33.79,36.67,"rainbow, GuaPi smiles",Kling 3.0 Omni,GuaPi,Held,36.0,,https://refvid.com/media/series/guapi/ep04.mp4
+ep04,"Ep 4, The Rain Cloud Jar",13,33.79,36.67,"rainbow, GuaPi smiles",Kling 3.0 Omni,Xiaobai,Held,36.0,,https://refvid.com/media/series/guapi/ep04.mp4
