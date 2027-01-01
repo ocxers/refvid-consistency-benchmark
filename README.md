@@ -15,6 +15,7 @@ One study a week, each in its own folder under [`studies/`](studies), with its d
 | 2026-12-17 | #1 Reference consistency benchmark | Does the subject in the reference photos stay the same in every frame, per model? | [root](#results) | [refvid.com](https://refvid.com/research/ai-video-model-benchmark) |
 | 2026-12-24 | #2 Why AI video generation fails | Of 2,963 real jobs on 11 models, what failed, and how much of it was the safety filter? | [studies/2026-12-24-ai-video-generation-failed](studies/2026-12-24-ai-video-generation-failed) | [refvid.com](https://refvid.com/research/ai-video-generation-failed) |
 | 2026-12-31 | #3 Does the character survive a cut? | Across 55 shots of four AI cartoon episodes, is each character still its reference sheet after every cut? | [studies/2026-12-31-ai-video-character-consistency](studies/2026-12-31-ai-video-character-consistency) | [refvid.com](https://refvid.com/research/ai-video-character-consistency) |
+| 2027-01-01 | #4 HappyWan vs HappyWan Prime | Same three photos, same prompt, same 5 s at 720p: what does the 40 % dearer Prime tier buy? | [studies/2027-01-01-happywan-vs-happywan-prime](studies/2027-01-01-happywan-vs-happywan-prime) | [refvid.com](https://refvid.com/research/happywan-vs-happywan-prime) |
 
 ## What is measured
 
